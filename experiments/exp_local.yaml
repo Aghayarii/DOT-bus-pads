@@ -1,0 +1,12 @@
+id: exp_local_unet_tiny
+data:
+  images_dir: data/interim/tiles/images
+  masks_dir: data/interim/tiles/masks
+  img_size: 512
+train:
+  batch_size: 4
+  epochs: 10
+  lr: 1e-3
+  val_split: 0.2
+artifacts:
+  out_dir: models/exp_local_unet_tiny
